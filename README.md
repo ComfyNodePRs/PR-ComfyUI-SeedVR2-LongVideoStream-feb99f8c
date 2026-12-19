@@ -54,6 +54,12 @@ Connect a VHS Load Video node's `IMAGE` output to this node's `images` input. Op
 
 This route accepts VHS frames, including frames already processed by VHS. Keep in mind that VHS has already loaded the whole batch into RAM before this node starts, so the VIDEO route is better for very long clips.
 
+## Example workflow
+
+[Open the native VIDEO example JSON](workflows/SeedVR2_LongVideo_Stream_VIDEO.json) and drag it onto the ComfyUI canvas (or load it from the Workflows menu). It shows the recommended long-video route with numbered nodes, notes, tested default settings, and a `PreviewAny` node that displays the result report. `images` and `audio` outputs are intentionally left unconnected.
+
+The example stores the tested filenames (`man_in_the_rain.mp4`, `SeedVR\seedvr2_7b_sharp_int8_convrot.safetensors`, `seedvr2_ema_vae_fp16.safetensors`). If your files have different names, simply choose your video and matching SeedVR2 model/VAE from the dropdowns after loading.
+
 ## Outputs
 
 | Output | Type | What you get |

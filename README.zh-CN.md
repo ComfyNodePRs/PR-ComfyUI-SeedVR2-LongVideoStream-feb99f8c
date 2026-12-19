@@ -54,6 +54,12 @@ git clone https://github.com/zyd232/ComfyUI-SeedVR2-LongVideoStream.git
 
 VHS 已经处理过的帧也可以直接接入。但请注意：在到达本节点之前，VHS 已经把整批帧放进了内存，所以特别长的视频还是优先走 VIDEO 路线。
 
+## 示例工作流
+
+[打开原生 VIDEO 示例 JSON](workflows/SeedVR2_LongVideo_Stream_VIDEO.json)，直接拖到 ComfyUI 画布上（也可以从 Workflows 菜单加载）。它展示了推荐的长视频路线：节点带编号，画布上有说明备注，参数是实测默认值，还接了一个 `PreviewAny` 显示运行报告。`images` 和 `audio` 输出故意保持不连接。
+
+示例里保存的是作者测试时的文件名（`man_in_the_rain.mp4`、`SeedVR\seedvr2_7b_sharp_int8_convrot.safetensors`、`seedvr2_ema_vae_fp16.safetensors`）。如果您的文件名不同，加载后在对应节点下拉框里选择自己的视频和配套 SeedVR2 模型／VAE 即可。
+
 ## 输出端
 
 | 输出 | 类型 | 内容 |
