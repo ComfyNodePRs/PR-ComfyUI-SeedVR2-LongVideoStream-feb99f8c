@@ -112,7 +112,6 @@ If `images` or `audio` is not connected, it is left empty and costs no extra mem
 - Output is H.264 MP4 with the input frame rate. VIDEO input keeps its original audio when compatible, otherwise the audio is converted to AAC in the MP4. IMAGE input adds audio only when you connect the optional `audio` input.
 - Adjacent windows are blended with raised-cosine weights. This smooths transitions but cannot guarantee an invisible seam; check fast-motion shots. If you see ghosting around a transition, try a smaller `overlap_frames`, or a different `window_frames`/`seed`.
 - Fixed seed is used for every window. Temporary working files live under `output/_seedvr2_longvideo_work/` and are cleaned automatically. There is no resume-after-failure support yet.
-- Tested on Windows with ComfyUI 0.48.0, an RTX 4090 24GB, the 7B sharp int8 model and a 1280×720 → 2560×1440 three-window clip. Very long clips have not yet been stress-tested for peak RAM; the bounded behavior comes from processing one window at a time and writing it to disk.
 
 ## License
 
